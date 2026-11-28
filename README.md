@@ -1,3 +1,5 @@
+# Alexandre Júnio Canuto Lopes
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7F7,100:9B59B6&height=200&section=header&text=Junio%20Canuto&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%26%20SaaS%20%7C%20Bras%C3%ADlia%2C%20BR%20%F0%9F%87%A7%F0%9F%87%B7&descAlignY=56&descSize=17" width="100%" />
@@ -8,7 +10,11 @@
 
 ---
 
-## 🧑‍💻 About Me
+## Sobre mim
+
+Sou técnico em Administração pela Escola Técnica de Ceilândia, em Brasília, com formação concluída em 2025. Desenvolvo projetos de software voltados à escrita, à educação e à gestão de documentos.
+
+[Conheça meu portfólio de projetos](https://github.com/Junio243/portfolio-showcase).
 
 <div align="center">
 
@@ -34,6 +40,7 @@
 
 | Project | Description | Stack | Live |
 |---------|-------------|-------|------|
+| **[Escrita IA](https://github.com/Junio243/escrita-ia)** | Extensão Chrome para revisão e reescrita de textos | JavaScript · Manifest V3 | [Demonstração](https://junio243.github.io/escrita-ia/) |
 | **[SignFlow](https://github.com/Junio243/signflow)** | 🖊️ Digital signature & document auth platform | Next.js · JS · Supabase | [signflow-orpin.vercel.app](https://signflow-orpin.vercel.app) |
 | **[DocVault API](https://github.com/Junio243/docvault-api)** | 📦 Document vault REST API | TypeScript · Vercel | [docvault-api-cl21.vercel.app](https://docvault-api-cl21.vercel.app/) |
 | **[AI Browser Assistant](https://github.com/Junio243/AI-Browser-Assistant)** | 🤖 Chrome ext. — Gemini as autonomous browser agent | JS · Gemini Vision | [Landing](https://ai-assistant-landing-page-kappa.vercel.app/) |
